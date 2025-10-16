@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.menu {
+    background-color: #1f1f1f;
+    color: white;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    gap: 20px;
+    padding: 0 40px;            
+}
+
+.menu img {
+    height: 80px;
+    width: auto;
+}
+
+.menu nav {
+    display: flex;
+    gap: 20px;
+}
+
+.menu nav a {
+    color: white;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+}
+
+.menu nav a.underline {
+    text-decoration: underline; 
+}
+
+
+.banner {
+    background-image: url('../MuseuVelhoPodre/Projeto Museu/Projeto Museu/imagens/banner.png');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 500px;
+    text-align: center;
+}
+
+.botao {
+    margin-top: 20px;
+    padding: 12px 32px;
+    background-color: #848484;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+}
+
+.botao:hover {
+    background-color: #545454;
+}
+
+.carousel{
+    text-align: center;
+    background-color: rgb(228, 228, 228);
+}
+
+.carousel img {
+    width: 50%;
+    height: auto;
+    padding:20px 0px 40px ;
+
+}
+
+.carousel h2 {
+    font-family: 'cinzel', serif;
+    padding: 20px;
+}
+
+.localizacao{
+    background-color: #fffdf3;
+    text-align: center;
+    padding:20px;
+    font-family:'cinzel',serif;
+}
+
+.localizacao img {
+    width: 50%;
+    height: auto;
+    padding:20px 0px 40px;
+}
